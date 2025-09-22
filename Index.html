@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>പ്രണയമഷി | Pranayamashi - The Complete Archive</title>
+    <style>
+        /* --- Google Fonts --- */
+        @import url('https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+        /* --- Global Styles & Color Palette --- */
+        :root {
+            --bg-color: #FDFDF0;      /* Soft Cream */
+            --text-color: #3D403A;    /* Dark Olive */
+            --primary-color: #004d40; /* Deep Green */
+            --accent-color: #D4AF37;  /* Gold */
+            --card-bg: #FFFFFF;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', 'Manjari', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+
+        /* --- Typography --- */
+        h1, h2, h3, h4 {
+            font-family: 'Merriweather', 'Manjari', serif;
+            color: var(--primary-color);
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 50px;
+        }
+
+        h3 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* --- Layout & Structure --- */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid #e0e0e0;
+            background-color: var(--card-bg);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Merriweather', serif;
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+        
+        /* --- Specific Section Styles --- */
+        .welcome-banner {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: rgba(0, 77, 64, 0.05);
+        }
+        
+        .toc {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 15px 25px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+        .toc h4 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+        .toc ul {
+            list-style-type: none;
+            padding: 0;
+            columns: 2;
+            -webkit-columns: 2;
+            -moz-columns: 2;
+        }
+        .toc ul li {
+            margin-bottom: 8px;
+        }
+        .toc a {
+            text-decoration: none;
+            color: var(--text-color);
+        }
+        .toc a:hover {
+            text-decoration: underline;
+            color: var(--accent-color);
+        }
+
+        .poem-card {
+            background-color: var(--card-bg);
+            border: 1px solid #e0e0e0;
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 5px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            page-break-inside: avoid;
+        }
+        
+        .poem-card .poem-title {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.8em;
+        }
+
+        .poem-card .author {
+            font-style: italic;
+            text-align: right;
+            color: #777;
+            margin-top: 20px;
+            font-weight: 700;
+        }
+        
+        .poem-card pre, .poem-card .prose {
+            white-space: pre-wrap;
+            font-family: inherit;
+            font-size: 1.1em;
+            line-height: 1.9;
+        }
+        
+        .prose p { margin-bottom: 1em; }
+
+        .translation-block {
+            border-top: 1px dashed #ccc;
+            margin-top: 20px;
+            padding-top: 20px;
+        }
+        
+        .translation-block h4 {
+            margin-top: 0;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--primary-color);
+            color: var(--bg-color);
+        }
+
+        /* --- Responsive Design for Mobile --- */
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 15px; }
+            nav { width: 100%; display: flex; justify-content: center; flex-wrap: wrap; }
+            nav a { margin: 5px 10px; }
+            .toc ul { columns: 1; -webkit-columns: 1; -moz-columns: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">പ്രണയമഷി | Pranayamashi</a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#malayalam">Malayalam</a>
+            <a href="#english">English</a>
+            <a href="#global">Global</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="welcome-banner">
+            <div class="container">
+                <h1>The Ink of Love</h1>
+                <p>The Complete Archive of Devotional Poetry<br>celebrating the Prophet Muhammad (ﷺ).</p>
+            </div>
+        </section>
+ <section id="home">
+            <div class="container">
+                <div class="editor-note">
+                    <h3>From the Editor's Desk</h3>
+                    <div class="prose">
+                        <p>അക്ഷരങ്ങൾ കൊണ്ട് പ്രവാചകാനുരാഗത്തിന്റെ മനോഹരമായ പൂന്തോട്ടം തീർക്കുകയാണ് ഈ പഞ്ചഭാഷാ കവിതാ സമാഹാരം. ഹൃദയത്തിൽ നിന്നും ഒഴുകിവരുന്ന ഈ സ്നേഹപ്രവാഹത്തെ ഒരുമിച്ച് ചേർക്കാൻ സാധിച്ചതിൽ ഞാൻ അത്യധികം സന്തോഷവാനാണ്.</p>
+                        <p>ഓരോ കവിതയും ഓരോ പ്രാർത്ഥനയാണ്. ഓരോ വാക്കും ഓരോ സ്വലാത്താണ്. ഈ സമാഹാരം വായനക്കാരുടെ ഹൃദയങ്ങളിൽ പ്രവാചക സ്നേഹത്തിന്റെ പുതിയ വാതിലുകൾ തുറക്കുമെന്ന് ഞാൻ പ്രത്യാശിക്കുന്നു. അവിടുത്തെ ഓർമകൾ നമ്മെ കൂടുതൽ നല്ല മനുഷ്യരാകാൻ പ്രേരിപ്പിക്കട്ടെ.</p>
+                    </div>
+                    <div class="editor-signature">
+                        <p>സ്നേഹത്തോടെ,</p>
+                        <p><strong>മുഹമ്മദ് നൗഫൽ അദനി</strong><br>(Chief Editor)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+        <section id="malayalam">
+            <div class="container">
+                <h2>മലയാള കവിതകൾ (Malayalam Poems)</h2>
+                <div class="toc">
+                    <h4>Contents:</h4>
+                    <ul>
+                        <li><a href="#ml1">കണ്ണീരിൽ ഒരു തേട്ടം</a></li>
+                        <li><a href="#ml2">ഹിറായിലെ രാത്രി</a></li>
+                        <li><a href="#ml3">എൻ ഹബീബുല്ല</a></li>
+                        <li><a href="#ml4">യാ നബീ നൂറേ</a></li>
+                        <li><a href="#ml5">മക്കയുടെ മടിത്തട്ടിൽ (Prose)</a></li>
+                        <li><a href="#ml6">ഇഷ്‌ഖേ റസൂൽ</a></li>
+                        <li><a href="#ml7">അഷ്റഫുൽ ഖൽഖ്</a></li>
+                        <li><a href="#ml8">റസൂലേ ഞാൻ കണ്ടില്ല...</a></li>
+                        <li><a href="#ml9">വാഴ്ത്തപ്പെട്ട രാജാവ്</a></li>
+                        <li><a href="#ml10">വിസ്മയം പോലൊരു വരവ്</a></li>
+                        <li><a href="#ml11">മുത്ത് നബി കവിത</a></li>
+                        <li><a href="#ml12">ലോകത്തിൻ്റെ വെളിച്ചം</a></li>
+                        <li><a href="#ml13">ഖൽബിലെ പൂവ്</a></li>
+                        <li><a href="#ml14">നബിയേ നബിയേ...</a></li>
+                        <li><a href="#ml15">ഹബീബിൻ വസന്തം</a></li>
+                        <li><a href="#ml16">പുണ്യ മദീനയിലെ രാജകുമാരൻ (Prose)</a></li>
+                        <li><a href="#ml17">മുത്ത് റസൂലിൻ്റെ വരവ്</a></li>
+                        <li><a href="#ml18">നേർമാർഗം കാണിച്ച പ്രവാചകൻ</a></li>
+                        <li><a href="#ml19">പുണ്യ റസൂൽ</a></li>
+                        <li><a href="#ml20">മുത്ത് റസൂലിൻ വരവായി</a></li>
+                        <li><a href="#ml21">സ്നേഹത്തിൻ സാഗരം</a></li>
+                        <li><a href="#ml22">മരുഭൂവിലെ രാജകുമാരൻ</a></li>
+                        <li><a href="#ml23">മുത്ത് നബി (ﷺ)</a></li>
+                        <li><a href="#ml24">അങ്ങ് ഉദിച്ച നബിയെ (ﷺ)</a></li>
+                        <li><a href="#ml25">കാലങ്ങൾ മുമ്പേ...!</a></li>
+                        <li><a href="#ml26">ചന്ദ്രൻ തോൽക്കുന്ന ചന്തം</a></li>
+                        <li><a href="#ml27">ത്വാഹാ നബി (ﷺ)</a></li>
+                        <li><a href="#ml28">പ്രകാശമായ പ്രവാചകൻ (ﷺ)</a></li>
+                        <li><a href="#ml29">കാരുണ്യത്തിൻ്റെ ഖൽബ്</a></li>
+                        <li><a href="#ml30">എൻ പ്രിയ റസൂൽ (ﷺ)</a></li>
+                        <li><a href="#ml31">ഇരുളിൽ തെളിഞ്ഞ പ്രകാശം</a></li>
+                        <li><a href="#ml32">മുത്ത് നബി</a></li>
+                    </ul>
+                </div>
+                
+                <div class="poem-card" id="ml1"><h3 class="poem-title">കണ്ണീരിൽ ഒരു തേട്ടം</h3><pre>
+മതിമറന്നാഹ്ലാദത്താൽ മദീനയെ മറന്നുള്ള,
+ഈ മനസ്സിൽ മധുവൊന്ന് നിറയുന്നതെന്നാ...
+പാപഭാരം പേറിയുള്ള പാപിയിവളെയൊന്ന്,
+പാവനമാം തിരു ഹുബ്ബിൽ ചേർക്കുന്നതെന്നാ...
+***
+മരണമെത്തും മുമ്പേ, ആ മധുര നിലാവിനെ,
+തോൽപ്പിച്ചീടും മഹബൂബിൻ മൊഞ്ചൊന്ന് കാണുന്നതെന്നാ...
+ഇൽമുമില്ല, ഇഷ്ഖുമില്ല, മദ്ഹോതാൻ അറിയില്ല,
+പഥികയാം ഇവളുടെ വേദന തീരുന്നതെന്നാ...
+***
+അങ്ങയുടെ കാരുണ്യത്തിൽ പ്രതീക്ഷയർപ്പിച്ചു ഞാൻ,
+റൂഹകലുവോളം കാത്തിരിക്കാം റസൂലേ...
+കൺകുളിരെ കാണുവാനായ്, കൊതിയൊന്ന് തീരുവാനായ്,
+കണ്ണീരോടെ ഞാനിന്നും തേടുകയാണേ...
+                </pre><p class="author">- സാജിത മുസ്തഫ</p></div>
+
+                <div class="poem-card" id="ml2"><h3 class="poem-title">ഹിറായിലെ രാത്രി</h3><pre>
+പോറ്റുമ്മ വളർത്തിയൊരാ ജീവിത പാതയിൽ,
+സത്യത്തിൻ പ്രബോധനം വന്നണയും മുമ്പേ,
+ഒറ്റയ്ക്കിരുന്നു ആ തിരുദൂതർ ഹിറയെന്ന ഗുഹയിൽ,
+ധ്യാനനിമഗ്നനായി സത്യം തേടി...
+***
+അന്നദ്ദേഹത്തിൻ്റെ ഗുഹയിൽ കടന്നുവന്ന മാലാഖ,
+ശക്തമായി ആ തിരുമേനിയെ നെഞ്ചോട് ചേർത്തണച്ചു.
+"ഇഖ്‌റഅ്" എന്നാദ്യ വചനം കേട്ടപ്പോൾ,
+അതുവരെയില്ലാത്തൊരനുഭൂതി പടർന്നു.
+***
+അതുവരെ കേൾക്കാത്തൊരു മാധുര്യം,
+അതിമനോഹരമായ ദൈവിക വചനങ്ങൾ,
+ദിവ്യാനുരാഗത്തിൻ തേൻമഴയായി പെയ്തു.
+                </pre><p class="author">- ഷബീർ മൂർക്കനാട്</p></div>
+                
+                <div class="poem-card" id="ml3"><h3 class="poem-title">എൻ ഹബീബുല്ല</h3><pre>
+കേട്ടിടുന്ന കാതിനൊപ്പം മദ്ഹുമുയരുന്നു,
+കണ്ടിടുന്ന കാഴ്ച്ചയെല്ലാം മുത്തിനാവുന്നു.
+സ്നേഹമെന്ന വാക്കിലെല്ലാം അങ്ങയാവുന്നു,
+സ്നേഹത്തിനോ രൂപമില്ല അരൂപിയാണത്രേ,
+മുത്തിലുള്ള സ്നേഹമോ അപൂർവ്വമാണത്രേ.
+***
+സലാം ചൊല്ലി പിരിയും മുമ്പ് മുത്തിനെ കാണുവാൻ,
+ഇരുൾ വന്നു നിറയും മുമ്പ് വിധി എന്നിൽ നൽകുമോ?
+നിന്റെ വേദന കേട്ടിടുമ്പോൾ കണ്ണുനിറയാറുണ്ട്,
+എന്റെ യാതന കേൾക്കുമോ എൻ ഹബീബല്ലാ...
+                </pre><p class="author">- SINAN CPM</p></div>
+
+                <div class="poem-card" id="ml4"><h3 class="poem-title">യാ നബീ നൂറേ</h3><pre>
+ഹബീബേ, അങ്ങയെ കണ്ടു മരിക്കാനാണെൻ്റെ മോഹം,
+ആ പുഞ്ചിരിയിൽ അലിഞ്ഞു തീരാനാണെൻ്റെ ദാഹം.
+അങ്ങില്ലാത്തൊരു ലോകം ഓർക്കുവാനാകില്ല റസൂലേ,
+അങ്ങാണല്ലോ സത്യത്തിൽ ഈ ലോകത്തിൻ വസന്തം.
+***
+ഒരായിരം ജന്മം കടപ്പെട്ടാലും തീരുകില്ലാ,
+അങ്ങില്ലെങ്കിൽ ഈ ലോകം ഇരുട്ടായിപ്പോകുമാ...
+വിടരും ആ പുഞ്ചിരി കാണുമ്പോൾ തങ്ങളെ,
+എൻ്റെ ഹൃദയം അതിലലിഞ്ഞു ചേരുന്നു.
+***
+ഒരായിരം പൂച്ചെണ്ടുകൾ സമർപ്പിച്ചാലും,
+കടലുകൾ മഷിയാക്കി വർണ്ണിച്ചാലും,
+അങ്ങയോടുള്ള എൻ്റെ പ്രണയം തീരുകയില്ലല്ലോ...
+അങ്ങയോടുള്ള എൻ്റെ സ്നേഹം കുറയുകയില്ലല്ലോ...
+                </pre><p class="author">- ഷെസിൻ കണ്ണൂർ</p></div>
+
+                <div class="poem-card" id="ml5"><h3 class="poem-title">മക്കയുടെ മടിത്തട്ടിൽ</h3><div class="prose">
+<p>മക്കയുടെ മടിത്തട്ടിൽ ആ മഹനീയ പൂത്തിങ്കൾ പിറവിയെടുത്തത് സ്വർഗ്ഗതുല്യമായ, ലളിതമായൊരു ഭവനത്തിലായിരുന്നു. ആ വരവിൽ സന്തോഷിച്ച് മലക്കുകളും പക്ഷികളും ആനന്ദഗീതം പാടി. ആ പൂമുഖത്ത് സന്തോഷത്തിൻ്റെ പ്രകാശകിരണങ്ങൾ മിന്നിമറിഞ്ഞു.</p>
+<p>മക്കയുടെ താഴ്‌വരയിലെ പുൽമേടുകളിൽ അനാഥനായി ആടുമേച്ചു നടന്നപ്പോഴും, തൻ്റെ എല്ലാ കാര്യങ്ങളും അവർ ഇലാഹിൽ അർപ്പിച്ചു. ഹിറാഗുഹയിൽ 'ഇഖ്‌റഅ്' എന്ന ദൈവിക വചനം ഇറങ്ങിയപ്പോൾ ഭയന്നു വിറച്ച് ശരീരം തളർന്നപ്പോഴും, കൂട്ടിന് പ്രിയ പത്നി ഖദീജ (റ) മാത്രമുണ്ടായിരുന്നു. കാരുണ്യത്തിൻ്റെ പ്രതീകമായ ആ മുത്ത് നബിയുടെ ജന്മദിനത്തിൽ, ലോകമെമ്പാടുമുള്ള അവിടുത്തെ അനുരാഗികൾ പുളകിതരാകുന്നു.</p>
+                </div><p class="author">- ബുഷ്‌റ സുബൈർ</p></div>
+
+                <div class="poem-card" id="ml6"><h3 class="poem-title">ഇഷ്‌ഖേ റസൂൽ</h3><pre>
+പ്രപഞ്ചനാഥനെ മാത്രം വണങ്ങുവാൻ,
+ജനങ്ങളെ ക്ഷണിക്കാൻ വന്നവരിൽ,
+അമ്പിയാക്കൾ തൻ നേതാവായ് വന്ന,
+അന്തിമ ദൂതനാം ഞങ്ങളുടെ നബി.
+***
+"നിങ്ങളിൽ ഏറ്റവും ഉത്തമൻ,
+ഏറ്റവും നല്ല സ്വഭാവമുള്ളവൻ" എന്ന്,
+ലോകത്തെ പഠിപ്പിച്ച പുണ്യ നബി.
+***
+"വിട്ടുവീഴ്ച ചെയ്യൂ, നന്മ കൽപ്പിക്കൂ,
+അറിവില്ലാത്തോരെ അവഗണിക്കൂ" എന്ന്,
+ഖുർആനിൻ പാഠങ്ങൾ ജീവിതം കൊണ്ട്,
+നമുക്ക് കാണിച്ചു തന്ന മുത്ത് നബി.
+                </pre><p class="author">- ജസീമ ഇസ്മാഇൽ</p></div>
+
+                <div class="poem-card" id="ml7"><h3 class="poem-title">അഷ്റഫുൽ ഖൽഖ്</h3><pre>
+അൽഹംദുലില്ലാഹ് എന്ന് ചൊല്ലി ഞാനും,
+മദ്ഹിൻ്റെ വരികളിന്നെഴുതുന്നു.
+സ്നേഹത്തോടെ ചൊല്ലുന്നു ഞാൻ എന്നും,
+സ്വലാത്തും സലാമും പുകളുകളോടെ.
+***
+അഹദവൻ ആദിയിൽ പടച്ച നൂറല്ലേ...
+അഹദിന് ഏറ്റവും പ്രിയപ്പെട്ടൊരല്ലേ...
+റബ്ബവൻ വാഴ്ത്തുന്ന സ്വല്ലല്ലാഹ്,
+അഷ്റഫുൽ ഖൽഖാം യാ റസൂലള്ളാ...
+                </pre><p class="author">- ഷാഹിദ അഫ്സൽ</p></div>
+
+                <div class="poem-card" id="ml8"><h3 class="poem-title">റസൂലേ ഞാൻ കണ്ടില്ല...</h3><pre>
+റസൂലേ ഞാൻ കണ്ടില്ല...
+കണ്ടവരെയും ഞാൻ കണ്ടില്ല...
+ഞാൻ ഒരു പാപിയായി അന്നും ജനിച്ചില്ല...
+ഈ ഞാൻ ഇന്ന് ഇവിടെ അർഹനും അല്ല...
+***
+എന്നാലും നബിയെ ആശയാണ് കാണുവാൻ...
+ശഫാഅത്തിനായി അങ്ങല്ലാതെ ആരുമില്ല...
+ഞാൻ ചെയ്യാത്ത പാപവും ഇന്നില്ല...
+സ്വഹാബത്തിന്റെ കാലത്ത് ഭൂമിയിൽ ഞാൻ ഉണ്ടായിരുന്നുവെങ്കിൽ...
+***
+ഹറാമിന്റെ കാലത്ത് ജനിച്ചുപോയി നബിയെ...
+അങ്ങ് എന്നിലേക്ക് ഒന്നു നോക്കണം നബിയെ...
+തെറ്റ് ചെയ്തവനാണ് കൈവിടല്ലേ നബിയെ...
+അർഹൻ അല്ലാത്ത ഒരു പാപിയാണ് നബിയെ...
+                </pre><p class="author">- ശാസിൽ</p></div>
+
+                <div class="poem-card" id="ml9"><h3 class="poem-title">വാഴ്ത്തപ്പെട്ട രാജാവ്</h3><pre>
+യസ്രിബിൽ ഉണ്ടൊരു രാജാവ്
+ലോകം വാഴ്ത്തിയ രാജാവ്
+അജയ്യനായ രാജാവ്
+***
+മക്കാ മണ്ണിൽ പിറവി എടുത്തു
+മുത്തലിബ് എന്നൊരു ഉപ്പാപ്പ
+മുഹമ്മദ് എന്നൊരു പേരിട്ടു
+***
+ഹാഷിം എന്നൊരു വംശം തൻ
+ഖുറൈശി അവരുടെ ഗോത്രം തൻ
+പുഞ്ചിരിച്ചു മക്കക്കാർ
+തേങ്ങി കരഞ്ഞ് ഇബിലീസ്
+                </pre><p class="author">- അമീൻ ജമാൽ</p></div>
+
+                <div class="poem-card" id="ml10"><h3 class="poem-title">വിസ്മയം പോലൊരു വരവ്</h3><pre>
+നബിയേ, അങ്ങയുടെ വരവൊരു,
+വിസ്മയം പോലായിരുന്നു ഞങ്ങൾക്കിവിടെ.
+അങ്ങില്ലാത്തൊരു ലോകം,
+ഓർക്കാൻ പോലും കഴിയുന്നില്ല നബിയേ.
+***
+നബിയേ നബിയേ, ഞങ്ങളുടെ നബിയേ,
+അങ്ങില്ലായിരുന്നെങ്കിൽ ഈ ലോകം...
+എത്രയേറെ ശൂന്യമായിരുന്നേനെ...
+***
+കാരുണ്യത്തിൻ്റെ കടലും അങ്ങാണല്ലോ,
+മനസ്സിന് ശാന്തി പകരും ദീപവും അങ്ങാണല്ലോ.
+സ്നേഹത്തിൻ്റെ ദിവ്യ സന്ദേശങ്ങൾ,
+ലോകത്തിനു നൽകിയതും അങ്ങാണല്ലോ.
+                </pre><p class="author">- സയ്യിദ് ഫാദി അദ്ൽ</p></div>
+
+                <div class="poem-card" id="ml11"><h3 class="poem-title">മുത്ത് നബി കവിത</h3><pre>
+നബിയെ നബിയെ മുജ്തബാ നബിയെ
+ലോകത്തിന് നേതാവ് നബി
+നമ്മുടെ ജീവനാം നബി
+നമ്മുടെ കാവലാണ് നബി
+***
+അങ്ങോടാണ് എനിക്കു മോഹം
+അങ്ങയെ കാണാൻ മോഹം
+അങ്ങല്ലാതെ മറ്റാരുമില്ല
+നബിയെ നബിയെ ത്വാഹാ നബിയെ
+***
+മദീനത്തെ പൂവേ റസൂലേ
+കനവിൽ വന്നൂടെ നബിയെ
+ഖൽബിൽ അണഞ്ഞൂടെ നബിയെ
+നബിയെ നബിയെ കരുണ കടലേ
+                </pre><p class="author">- റബാഹ് സമീർ</p></div>
+
+                <div class="poem-card" id="ml12"><h3 class="poem-title">ലോകത്തിൻ്റെ വെളിച്ചം</h3><pre>
+ഒരു ദിനം ലോകത്തൊരു വെളിച്ചം പിറന്നു,
+ഹൃദയങ്ങളെയും കണ്ണുകളെയും ശുദ്ധീകരിക്കാൻ.
+സത്യത്തിൻ പാതയിൽ, ദയയോടെ നടന്നു,
+ലോകത്തിന് മുഴുവൻ മാതൃകയാകാൻ.
+***
+ഏകനാം ദൈവത്തെക്കുറിച്ചുള്ള സത്യം,
+സ്നേഹത്തോടെ ലോകത്തെ പഠിപ്പിച്ചു.
+പരിശുദ്ധ ജീവിതത്തിൻ പൂർണ്ണ പദ്ധതി,
+വിനയത്തോടെ നമുക്കേകി തിരുദൂതർ.
+***
+അവിടുത്തെ കാരുണ്യം ദൂരെയുമെത്തി,
+വഴികാട്ടുന്ന താരകമായി, തിളങ്ങുന്നൊരാത്മാവായി.
+പുണ്യ പ്രവാചകൻ (ﷺ) ലോകത്തിന് നൽകി,
+ഒരിക്കലും കെടാത്ത പ്രതീക്ഷതൻ വെളിച്ചം.
+                </pre><p class="author">- അൽഫി റോഷൻ</p></div>
+
+                <div class="poem-card" id="ml13"><h3 class="poem-title">ഖൽബിലെ പൂവ്</h3><pre>
+നബി നബി, ഞങ്ങളുടെ പ്രിയ നബി,
+അങ്ങാണല്ലോ എൻ്റെ ഖൽബിലെ പൂവ്.
+അങ്ങയെക്കുറിച്ച് എത്ര പറഞ്ഞാലും മതിവരില്ല,
+എന്നോടൊപ്പം അങ്ങ് വന്നെങ്കിലെന്നാശിച്ചു പോകുന്നു.
+***
+അങ്ങ് എൻ്റെ മനസ്സിൻ പ്രകാശമാണ്,
+പ്രകാശപൂരിതമായൊരു ദീപമാണ്.
+അങ്ങയുടെ തിരുമുഖം ഒന്നാസ്വദിക്കണം,
+റൗളാ ശരീഫിൽ ചെന്നൊരു സലാം പറയണം.
+***
+പുഞ്ചിരി തൂകുന്ന ആ മുഖമൊന്ന് കാണണം,
+അങ്ങയുടെ നാമം തന്നെയാണെനിക്കൈശ്വര്യം.
+                </pre><p class="author">- അൽത്താഫ് വി പി</p></div>
+
+                <div class="poem-card" id="ml14"><h3 class="poem-title">നബിയേ നബിയേ...</h3><pre>
+നബിയേ നബിയേ... മുഹമ്മദ് നബിയേ...
+നബിയേ നബിയേ... മുജ്തബാ നബിയേ...
+***
+മക്കയിലുദിച്ച ഖാത്തമുന്നബിയേ,
+മുസ്‌ലിം ഉമ്മത്തിൻ ഖൽബിലുദിച്ചൊരേ...
+മക്കക്കും മദീനക്കും ലോക മുസ്‌ലിങ്ങൾക്കും,
+മുത്താണല്ലോ അങ്ങ് യാ നബിയേ...
+***
+കാരുണ്യത്തിൻ്റെ സാഗരമായ നബിയേ...
+ലോകത്തിൻ്റെ കെടാവിളക്കായ നബിയേ...
+സത്യത്തിൻ്റെ നേർവഴി കാണിച്ച ദൂതരേ,
+അങ്ങാണല്ലോ ഞങ്ങളുടെ വഴികാട്ടി.
+                </pre><p class="author">- ഹാദി സൈദ് രാജ്</p></div>
+
+                <div class="poem-card" id="ml15"><h3 class="poem-title">ഹബീബിൻ വസന്തം</h3><pre>
+ഹബീബേ, നൂറുൽ ഹുദാ...
+അങ്ങാണല്ലോ ഈ ലോകത്തിൻ വസന്തം.
+അങ്ങല്ലാതെ മറ്റാരാണ് റസൂലേ,
+ഈ ഉമ്മത്തിന് തണലേകുവാൻ.
+***
+ശഫാഅത്തിന് അർഹൻ തങ്ങളാണല്ലോ,
+സ്വർഗ്ഗീയ കൗസറിൻ ഉടമയും തങ്ങൾ.
+പ്രപഞ്ചത്തിൻ പ്രഭയാകെ കടമെടുത്താലും,
+എഴുതിത്തീരില്ല അങ്ങയോടുള്ള പ്രണയം.
+                </pre><p class="author">- സായിദ് കണ്ണൂർ</p></div>
+
+                <div class="poem-card" id="ml16"><h3 class="poem-title">പുണ്യ മദീനയിലെ രാജകുമാരൻ</h3><div class="prose">
+<p>പുണ്യ മക്കയിൽ ജനിച്ച്, പുണ്യമദീനയിൽ അന്ത്യവിശ്രമം കൊള്ളുന്ന നമ്മുടെ പ്രിയപ്പെട്ട നബി മുഹമ്മദ് മുസ്തഫ (ﷺ), വലിയവരെയും ചെറിയവരെയും ഒരുപോലെ സ്നേഹിക്കാനും ബഹുമാനിക്കാനും നമ്മെ പഠിപ്പിച്ചു.</p>
+<p>സത്യദീനിന് വേണ്ടി നിലകൊണ്ടു. ഇസ്‌ലാം എന്ന സത്യമതത്തെക്കുറിച്ചും, പരിശുദ്ധ ഖുർആൻ എന്ന മാർഗ്ഗദർശനത്തെക്കുറിച്ചും അവർ ലോകത്തെ അറിയിച്ചു. മുത്തിന്റെ വരവോടെയാണ്, ജീവിക്കാൻ അവകാശമില്ലാതിരുന്ന പെൺകുഞ്ഞുങ്ങൾക്ക് സമൂഹത്തിൽ സുരക്ഷിതത്വവും സ്ഥാനവും ലഭിച്ചത്.</p>
+                </div><p class="author">- മിസ്ബാഹ് സമദ്</p></div>
+
+                <div class="poem-card" id="ml17"><h3 class="poem-title">മുത്ത് റസൂലിൻ്റെ വരവ്</h3><pre>
+മക്കയിൽ തിന്മകൾ നിറഞ്ഞിരുന്ന കാലം,
+ഏകനായ അല്ലാഹുവിനെ മറന്ന ലോകം.
+പെൺകുഞ്ഞിന് ജീവിക്കാൻ അവകാശമില്ല,
+ബഹുദൈവ വിശ്വാസം പടർന്ന കാലം.
+***
+പുണ്യ റസൂലിൻ്റെ വരവോടെ,
+തിന്മകളെല്ലാം അകന്നുപോയി.
+ലോകം ഏകനായ റബ്ബിനെ വിശ്വസിച്ചു,
+സ്ത്രീകൾക്ക് സ്വാതന്ത്ര്യത്തിൻ വെളിച്ചം ലഭിച്ചു.
+***
+തന്നെ ഉപദ്രവിച്ചവർക്ക് നേരെയും,
+തിരികെ നൽകിയത് പുഞ്ചിരി മാത്രം.
+വെറുപ്പിൻ്റെ വഴികളെ സ്നേഹം കൊണ്ട് മാറ്റി,
+ലോകത്ത് നന്മയുടെ വിത്തുകൾ വിതറി.
+                </pre><p class="author">- മിശാഫ് മൊയ്‌ദീൻ</p></div>
+
+                <div class="poem-card" id="ml18"><h3 class="poem-title">നേർമാർഗം കാണിച്ച പ്രവാചകൻ</h3><pre>
+ലോകമാകെ വഴിപിഴച്ച നേരം,
+ഏകനായ റബ്ബിനെ മറന്ന കാലം.
+നേർവഴി ആരും അറിയാതിരുന്നു,
+തിന്മകൾ ചുറ്റിലും നിറഞ്ഞിരുന്നു.
+***
+പെൺകുഞ്ഞിന് ജീവിക്കാൻ അവകാശമില്ല,
+ഹലാലും ഹറാമും അറിവുമില്ല.
+അപ്പോഴാണ് മുത്ത് നബി (ﷺ) വരുന്നത്,
+ലോകത്തിനൊരു വെളിച്ചമായി ഉദിച്ചത്.
+***
+ഇസ്‌ലാം എന്നൊരു മതമുണ്ടെന്നും,
+ഖുർആനെന്ന വേദഗ്രന്ഥമുണ്ടെന്നും,
+ആ പുണ്യ നബി ലോകത്തെ അറിയിച്ചു,
+തിന്മകളെല്ലാം അതോടെ അകന്നുപോയി.
+                </pre><p class="author">- സഫാദ് കെ പി</p></div>
+
+                <div class="poem-card" id="ml19"><h3 class="poem-title">പുണ്യ റസൂൽ</h3><pre>
+പുണ്യ റബീഉൽ അവ്വൽ മാസത്തിൽ,
+മക്കത്തെ മണ്ണിൽ പിറന്നു റസൂൽ.
+ആമിനാ ബീവിക്കും അബ്ദുല്ലക്കും,
+പൊന്നോമനയായി ഉദിച്ചു റസൂൽ.
+***
+സത്യദീനിന് വേണ്ടി നിലകൊണ്ടു,
+ഇസ്‌ലാമിൻ സന്ദേശം ലോകത്തറിയിച്ചു.
+ഖുർആനെന്ന വേദഗ്രന്ഥം നൽകി,
+ലോകത്തിന് നേർവഴി കാണിച്ചു.
+***
+മക്ക വിട്ട് മദീനയിലേക്ക് ഹിജ്റ പോയി,
+അവിടെ ദീനിൻ്റെ രാജാവായി.
+ആ പുണ്യമണ്ണിൽ തന്നെയാണെന്നും,
+അന്ത്യവിശ്രമം കൊള്ളുന്നതും.
+                </pre><p class="author">- റസിൽ പിഎം റഈസ്</p></div>
+
+                <div class="poem-card" id="ml20"><h3 class="poem-title">മുത്ത് റസൂലിൻ വരവായി</h3><pre>
+മക്കത്തെ മണ്ണിൽ ജന്മം കൊണ്ടു,
+മദീനത്തെ മണ്ണിൽ രാജാവായി.
+ആമിനാ ബീവിക്ക് പൊന്നുമോനായി,
+മുഹമ്മദ് എന്ന പേര് വിളങ്ങി.
+***
+പിതാവ് അബ്ദുല്ല നേരത്തെ മണ്മറഞ്ഞു,
+പിന്നാലെ മാതാവും യാത്രയായി.
+വല്ലിപ്പ അബ്ദുൽ മുത്തലിബായിരുന്നു തണൽ,
+പിന്നീട് നോക്കിയത് അബൂത്വാലിബ്.
+***
+ലോകമെങ്ങും വെണ്മ വിതറി,
+മുത്ത് റസൂലിൻ വരവായി.
+തിന്മയെന്നോരന്ധകാരത്തെ,
+ഇല്ലാതാക്കാൻ വന്ന വരവായി.
+                </pre><p class="author">- റിസ്‌വാൻ മുറമ്പാത്തി</p></div>
+
+                <div class="poem-card" id="ml21"><h3 class="poem-title">സ്നേഹത്തിൻ സാഗരം</h3><pre>
+മക്കത്തെ മണ്ണിൽ പിറന്ന ത്വാഹാ റസൂലുള്ളാ...
+അന്ത്യ പ്രവാചകനായി, ലോക നേതാവായി വന്നൊരാ...
+അങ്ങാണല്ലോ ഞങ്ങളുടെ ദീപം,
+അങ്ങാണല്ലോ സ്നേഹത്തിൻ സാഗരം.
+***
+നബിയുടെ സ്നേഹം പ്രകാശത്തിൻ വിളക്കാണ്,
+ഇരുളിൽ നമുക്ക് വഴി തെളിക്കുന്ന വിളക്കാണ്.
+കാരുണ്യം നിറഞ്ഞ ഖൽബാണ്,
+ലോകത്തിന് ലഭിച്ച സമ്മാനമാണാ ദീപം.
+                </pre><p class="author">- mujthaba mhd</p></div>
+
+                <div class="poem-card" id="ml22"><h3 class="poem-title">മരുഭൂവിലെ രാജകുമാരൻ</h3><pre>
+അബ്ദുല്ലയുടെ കൺമണിയാം മാണിക്യ മുത്താണ്,
+ആമിനാ ബീവി തൻ ആറ്റലോമനപ്പുത്രനാണ്.
+അങ്ങ് മരുഭൂവിൻ മണ്ണിൽ വളർന്നൊരു രാജകുമാരൻ,
+ഈ ലോകം മുഴുവൻ കീഴടക്കിയ രാജാവാണ്.
+***
+പനയോലക്കുടിലിൽ കഴിഞ്ഞിട്ടും,
+മനസ്സിൻ്റെ ഉള്ളറകളിൽ വെളിച്ചം പകർന്നവനേ...
+അങ്ങാണല്ലോ ത്വാഹാ റസൂൽ, ഞങ്ങളുടെ നേതാവേ.
+                </pre><p class="author">- ഇബ്രാഹിം സിനാൻ</p></div>
+
+                <div class="poem-card" id="ml23"><h3 class="poem-title">മുത്ത് നബി (ﷺ)</h3><pre>
+മക്കത്തെ മണ്ണിൽ പിറന്നുവീണൊരെൻ നബിയേ,
+മദീനത്തെ മണ്ണിൽ അന്തിയുറങ്ങും നബിയേ.
+പുണ്യ റബീഉൽ അവ്വൽ മാസത്തിൽ പിറന്നൊരേ,
+എൻ്റെ പ്രാർത്ഥനകളിൽ എന്നും നിറഞ്ഞൊരേ.
+***
+സത്യ പ്രബോധന വഴിയിൽ പൊരുതിയ നബിയേ,
+ഇസ്‌ലാമിൻ്റെ അന്ത്യ ദൂതനായ നബിയേ.
+എൻ്റെ ദീനിൻ്റെ രാജാവാണെൻ നബിയേ,
+ലോകം മുഴുവൻ വാഴ്ത്തുന്നൊരെൻ നബിയേ.
+                </pre><p class="author">- Ahamed Hamdan</p></div>
+
+                <div class="poem-card" id="ml24"><h3 class="poem-title">അങ്ങ് ഉദിച്ച നബിയെ (ﷺ)</h3><pre>
+നബി നബി നബിയേ...
+അങ്ങ് ഉദിച്ച നബിയേ...
+സത്യ ദൂതനാം നബിയേ...
+***
+മനസ്സിൻ്റെ ഉള്ളറയിൽ പ്രകാശം പകർന്നവനേ...
+ഇരുളാർന്ന വഴികളിൽ വിളക്കായ് ഉദിച്ചവനേ...
+മനസ്സിൻ്റെ വെളിച്ചമാണെൻ നബിയേ...
+കണ്ണീരിൻ്റെ ആഴമറിഞ്ഞ നബിയേ...
+***
+മക്കത്തെ മണ്ണിൽ വിരിഞ്ഞ പൂവേ, ത്വാഹാ നബിയേ...
+അങ്ങേക്ക് മേൽ ശാന്തി, അസ്സലാമു അലൈക്കും...
+                </pre><p class="author">- ആദിൽ അഹമ്മദ്‌</p></div>
+
+                <div class="poem-card" id="ml25"><h3 class="poem-title">കാലങ്ങൾ മുമ്പേ...!</h3><pre>
+ഹൃദയം നുറുങ്ങുന്ന വേദനയുണ്ടെങ്കിൽ,
+അഭയമായി ജ്വലിക്കുന്നു ത്വാഹാ റസൂൽ.
+അങ്ങല്ലാതെ ഞങ്ങൾക്കിവിടെ,
+അഭയം നൽകാനായി ആരുള്ളൂ...
+***
+ആയിരം വർഷം മുമ്പേ ഞാൻ ജനിച്ചിരുന്നെങ്കിൽ...
+ആയിരം ഖൽബുമായി ഞാൻ പിറന്നിരുന്നെങ്കിൽ...
+ആ ആയിരം ഖൽബിലും നിറയെ ഞാനെൻ,
+ഹബീബിനെ കണ്ട് കൊതി തീർത്തേനെ.
+                </pre><p class="author">- hathim</p></div>
+
+                <div class="poem-card" id="ml26"><h3 class="poem-title">ചന്ദ്രൻ തോൽക്കുന്ന ചന്തം</h3><pre>
+ചന്ദ്രൻ തോൽക്കുന്ന ചന്തമാണെന്നും,
+അതിലേറെ ചന്തമേറും പുഞ്ചിരിയാണെന്നും.
+മക്കയിൽ പൂത്തൊരു പൂമലരാണെൻ നബി,
+മരുഭൂവിൽ വിരിഞ്ഞ തേൻകണമാണെൻ നബി.
+***
+ഇസ്‌ലാമിൻ കൊടി വാനിലുയർത്തി,
+സത്യദീനിനായി പടപൊരുതി.
+പരിശുദ്ധ ദീനിനെ വളർത്തിയ പുണ്യ റസൂൽ,
+ലോകത്തെ നയിച്ച നേതാവാം റസൂൽ.
+                </pre><p class="author">- Althaf Rahuman</p></div>
+
+                <div class="poem-card" id="ml27"><h3 class="poem-title">ത്വാഹാ നബി (ﷺ)</h3><pre>
+ത്വാഹാ നബി, മുഹമ്മദ് നബി...
+ലോകത്തിൻ്റെ അന്ത്യ പ്രവാചകൻ.
+സ്വഹാബികൾ തൻ രാജാവ് നബി,
+മാനവരാശിയുടെ വഴികാട്ടി.
+***
+മക്കയിൽ ഉദിച്ച പൂമുത്താണോ?
+സ്വർഗ്ഗത്തിലേക്കുള്ള കവാടമാണോ?
+ആഴക്കടലിൻ്റെ അമൂല്യ മുത്താണോ?
+എൻ ത്വാഹാ നബി... എൻ പ്രിയ നബി...
+***
+ബദ്ർ ജയിച്ചടക്കിയ നബി,
+ശത്രുക്കളോട് പോലും കാരുണ്യം കാട്ടിയ നബി.
+വിരൽത്തുമ്പിനാൽ ചന്ദ്രനെ പിളർത്തിയ നബി,
+ഇസ്റാഉം മിഅ്റാജും പോയ നബി.
+                </pre><p class="author">- സഹിൽ.M</p></div>
+
+                <div class="poem-card" id="ml28"><h3 class="poem-title">പ്രകാശമായ പ്രവാചകൻ (ﷺ)</h3><pre>
+നബി (ﷺ) വന്നപ്പോൾ ലോകത്തിൻ്റെ ഇരുട്ടു മാറി,
+മാനവ ജീവിതം പ്രകാശപൂരിതമായി.
+വാക്കുകളാലല്ല, ജീവിതം കൊണ്ട് പഠിപ്പിച്ചു,
+കണ്ണീരിന് പകരം പുഞ്ചിരി നൽകി.
+***
+വധിക്കാൻ വന്നവൻ പോലും സ്തംഭിച്ചു നിന്നിടും,
+അത്രമേൽ ശാന്തമായിരുന്നു ആ തിരുമുഖം.
+കണ്ട മാത്രയിൽ സത്യം ഗ്രഹിച്ചിടും,
+അത്രമേൽ പ്രകാശമായിരുന്നു ആ വദനം.
+***
+മദീനയിലെ കാറ്റിലിന്നും അലയടിക്കുന്നുണ്ട്,
+അവിടുത്തെ സ്നേഹത്തിൻ സുഗന്ധം.
+അവിടുത്തെ ഓർക്കുന്ന ഓരോ ഹൃദയവും,
+കെടാത്ത പ്രകാശത്തിൻ തിരിനാളമായി മാറുന്നു.
+                </pre><p class="author">- സിനാൻ MTP</p></div>
+
+                <div class="poem-card" id="ml29"><h3 class="poem-title">കാരുണ്യത്തിൻ്റെ ഖൽബ്</h3><pre>
+യാ റസൂലേ, അങ്ങയുടെ വരവിന് ശേഷം,
+നമ്മുടെ ഈ ലോകം പുണ്യവും ശുദ്ധവുമായി.
+അങ്ങ് ഇല്ലായിരുന്നെങ്കിൽ ഈ ലോകം ദോഷത്തിലായേനെ,
+തങ്ങളുടെ വരവിനാൽ നാം മറ്റുള്ളവരേക്കാൾ ശ്രേഷ്ഠരാക്കപ്പെട്ടു.
+***
+ഒരായിരം ജന്മം കടപ്പെട്ടാലും തീരില്ലല്ലോ യാ ഹബീബേ,
+അങ്ങ് തെളിച്ച പ്രകാശ പാതയാണ് ഞങ്ങളുടെ ജീവിതം.
+ആമിനാ ബീവി ഈ ദുനിയാവിന് നൽകി,
+ലോകത്തിൻ്റെ കാരുണ്യമായ ആ ഖൽബിനെ.
+                </pre><p class="author">- റാദി വാവൂർ</p></div>
+
+                <div class="poem-card" id="ml30"><h3 class="poem-title">എൻ പ്രിയ റസൂൽ (ﷺ)</h3><pre>
+എൻ്റെ ചിതറിയ ചിന്തകളിൽ എന്നും അങ്ങാണല്ലോ റസൂലേ...
+മക്കയിൽ അങ്ങേക്ക് ജന്മം നൽകിയൊരാമിന ഉമ്മയോട് എനിക്കെന്നും സ്നേഹമാണ്.
+ലോകത്തിൻ്റെ നേതാവ് അങ്ങല്ലേ ഹബീബേ, എൻ്റെ അതിയായ പ്രേമവും അങ്ങയോടാണ്.
+സൂര്യനേക്കാൾ ജ്വലിക്കുന്നൊരഴകാണ് മുത്ത് നബിക്ക്, എൻ്റെ ഇഷ്ഖും എന്നും അങ്ങയോടാണ്.
+***
+മദ്ഹെഴുതി മനം നിറക്കാൻ മോഹമുണ്ട് ഹബീബേ...
+പാപിയായി തീർന്നവന് പരിതപിക്കാനല്ലേ യോഗം...
+                </pre><p class="author">- സ്വാലിഹ്. ഇ</p></div>
+
+                <div class="poem-card" id="ml31"><h3 class="poem-title">ഇരുളിൽ തെളിഞ്ഞ പ്രകാശം</h3><pre>
+അല്ലാഹുവിനെ വിശ്വസിക്കാതിരുന്നൊരുകാലം,
+ദൈവകല്പനകളെ എതിർത്തിരുന്നൊരുകാലം,
+പെൺകുഞ്ഞുങ്ങൾ ജീവനോടെ കൊല്ലപ്പെട്ട നേരം,
+ഹലാലും ഹറാമും വേർതിരിച്ചറിയാത്ത കാലം.
+***
+അങ്ങനെയൊരു കാലത്ത് റസൂൽ (ﷺ) വന്നതിന് ശേഷം,
+അകന്നുനിന്ന മനുഷ്യരെല്ലാം ഒന്നായി മാറി.
+തിന്മയേത്, നന്മയേതെന്ന് അവർ തിരിച്ചറിഞ്ഞു,
+അത് പഠിപ്പിച്ചത് നമ്മുടെ പുണ്യ നബിയാണല്ലോ.
+                </pre><p class="author">- സിയാദ് കെ</p></div>
+
+                <div class="poem-card" id="ml32"><h3 class="poem-title">മുത്ത് നബി</h3><pre>
+നബി(ﷺ) വന്ന നേരം മനുഷ്യരെല്ലാം ഒന്നായി,
+നന്മയും തിന്മയും പഠിപ്പിച്ചു പറഞ്ഞു തന്നു മുത്ത് നബി(ﷺ).
+മാതാപിതാക്കളെ അനുസരിക്കാനും പറഞ്ഞുതന്നു മുത്ത് നബി(ﷺ).
+പരലോകത്തും ഇഹലോകത്തും അനുസരിച്ചാൽ ഗുണമുണ്ടെന്ന് പറഞ്ഞു തന്നു മുത്ത് നബി(ﷺ).
+                </pre><p class="author">- റുശൈദ് പുളിക്കൽ</p></div>
+
+            </div>
+        </section>
+
+        <section id="english">
+            <div class="container">
+                <h2>English Poems</h2>
+                <div class="toc">
+                    <h4>Contents:</h4>
+                    <ul>
+                        <li><a href="#en1">FROM DARKNESS TO DAWN</a></li>
+                        <li><a href="#en2">Ooh prophet ooh prophet</a></li>
+                        <li><a href="#en3">A Face Like the Sun</a></li>
+                        <li><a href="#en4">Soul of Ummah</a></li>
+                        <li><a href="#en5">Our Beloved</a></li>
+                        <li><a href="#en6">From Darkness to Light</a></li>
+                        <li><a href="#en7">The Light of Faith</a></li>
+                    </ul>
+                </div>
+
+                <div class="poem-card" id="en1"><h3 class="poem-title">FROM DARKNESS TO DAWN</h3><pre>
+When darkness wrapped the weary world,
+When blinded hearts had lost their way,
+When cruelty reigned and justice slept,
+When idols ruled and hearts were chained,
+A sun arose to end the night.
+***
+His light unveiled the path of peace,
+wiped away the scars of hate,
+His mercy healed the broken soul.
+His voice lit flames of love in hearts,
+turned darkness into dawn.
+                </pre><p class="author">- Fathima Hiba Jamal</p></div>
+
+                <div class="poem-card" id="en2"><h3 class="poem-title">Ooh prophet ooh prophet</h3><pre>
+Ooh prophet, ooh prophet, you are our prophet,
+I gave you my heart and you gave me your soul.
+Now I'm seeing the beauty of Islam you made for us,
+We wish we had lived in the same age as you.
+***
+The smile of the prophet is all we need,
+His voice is the only one we wish to hear.
+His prayers for us are what we need to live.
+                </pre><p class="author">- Muhammed Ihjas</p></div>
+                
+                <div class="poem-card" id="en3"><h3 class="poem-title">A Face Like the Sun</h3><pre>
+To look upon his face was like the sun,
+A world of comfort for everyone.
+A gentle smile, no anger could you trace,
+For only loving-kindness filled that sacred space.
+***
+He called all souls to find the peaceful way,
+And stood beside them in their darkest day.
+He came to us, fifteen long centuries ago,
+And strove for truth, to help his people grow.
+                </pre><p class="author">- Rihan Thamarassery</p></div>
+
+                <div class="poem-card" id="en4"><h3 class="poem-title">Soul of Ummah</h3><pre>
+One day a light was born,
+In this world.
+To open the heart and eyes of ummah,
+Towards Allah with truth and kind.
+***
+He taught the world of one true God,
+With convincing ways.
+The humble man who gave us the perfect plan.
+His mercy reached both near and far,
+A shining soul, a guiding star.
+                </pre><p class="author">- Fayiz kollam</p></div>
+
+                <div class="poem-card" id="en5"><h3 class="poem-title">Our Beloved</h3><pre>
+He who strives for his ummah,
+For them to have a Jannah.
+He who cries for the ummah,
+For them to smile in the Jannah.
+***
+They tortured him for being who he is,
+But he sympathized to show who he is.
+He is who went wandering,
+For us to have a joyful standing.
+***
+He was our shelter,
+For us to go further.
+He is our Muhammed,
+Who is our Beloved.
+                </pre><p class="author">- Muhammed Haadi harees</p></div>
+
+                <div class="poem-card" id="en6"><h3 class="poem-title">From Darkness to Light</h3><pre>
+In an age of darkness, when hearts were cruel,
+When people strayed from God's celestial rule.
+A time when daughters were buried in shame,
+And innocence was fuel for hatred's flame.
+***
+Then came the man who opened every eye,
+And taught the soul with wisdom from on high.
+The man who came to heal the world's deep scar,
+Prophet Muhammad (ﷺ), our guiding star.
+                </pre><p class="author">- Mohammad Nihal VN</p></div>
+
+                <div class="poem-card" id="en7"><h3 class="poem-title">The Light of Faith</h3><pre>
+The light of faith that dawned in Makkah's sands,
+Fifteen hundred years ago, to illuminate all lands.
+The one who came to banish endless night,
+And fill the world with everlasting light.
+***
+A revolutionary, who against injustice,
+Raised the noble sword of wisdom and of grace.
+His legacy, a love that never parts—
+The great Prophet, Muhammad (ﷺ), king of hearts.
+                </pre><p class="author">- Muhsin TT</p></div>
+
+            </div>
+        </section>
+
+        <section id="global">
+            <div class="container">
+                <h2>Global Voices</h2>
+                <div class="toc">
+                    <h4>Contents:</h4>
+                    <ul>
+                        <li><a href="#gl1">The Prophet's Way (from Urdu)</a></li>
+                        <li><a href="#gl2">Poema en Español (Spanish)</a></li>
+                        <li><a href="#gl3">Poema sobre profeta (Spanish)</a></li>
+                        <li><a href="#gl4">Gedicht auf Deutsch (German)</a></li>
+                    </ul>
+                </div>
+
+                <div class="poem-card" id="gl1"><h3 class="poem-title">The Prophet's Way (from Urdu)</h3><pre>
+In a bad world, the Prophet taught us how to relate to each other. From a humble place, with a pure soul, the Prophet endured much; it was not easy. Though some showed cruelty towards him, he remained calm and cool, continuing to follow the perfect principles of Allah. He taught us how to love and care, even for an enemy, and to share what we have. He showed us what it means to be good, just as we know we should be. The Prophet is a true guide for the entire Ummah; his life is one of peace and endless trust.
+                </pre><p class="author">- Fayis s kollam</p></div>
+                
+                <div class="poem-card" id="gl2"><h3 class="poem-title">Poema en Español</h3><pre>
+Una flor de perla es el Profeta,
+una flor de miel es el Profeta.
+
+¿Podré verte una vez, oh Profeta?
+¿Podré escucharte una vez, oh Profeta?
+
+Mi corazón anhela verte, ¡oh Mensajero!
+¡Déjame verte al menos una vez, oh Amado!
+
+Concédeme tu intercesión, oh Profeta mío,
+pues no tengo a nadie más que a ti, oh Profeta mío.
+                </pre><p class="author">- Ameen Jamal</p></div>
+
+                <div class="poem-card" id="gl3"><h3 class="poem-title">Poema sobre profeta</h3><pre>
+Quiero ver una vez el rostro del Profeta,
+quiero ofrecerle allí un saludo.
+Es un gran anhelo poder contemplarlo,
+y darle un beso cuando lo encuentre.
+***
+¡Oh Mensajero, oh Amado!
+Tu madre fue Amina Bibi,
+tu padre fue Abdullah.
+Somos tu Ummah.
+En el Paraíso quiero tomar tu mano y ascender contigo.
+                </pre><p class="author">- Althaf VP</p></div>
+
+                <div class="poem-card" id="gl4"><h3 class="poem-title">Gedicht auf Deutsch (German Poem)</h3><pre>
+Er, der für seine Ummah strebt,
+Damit sie ein Paradies erlebt.
+Er, der für die Ummah weint,
+Damit sie im Paradies vereint.
+***
+Sie quälten ihn, weil er war, wer er ist,
+Doch er zeigte Mitgefühl zu jeder Frist.
+Er, der nicht schlief in den Nächten,
+Damit wir ruhig schlafen möchten.
+                </pre><div class="translation-block"><h4>English Translation</h4><pre>
+He who strives for his Ummah,
+So that they may experience Paradise.
+He who cries for the Ummah,
+So they are united in Paradise.
+***
+They tormented him for who he was,
+But he showed compassion at all times.
+He who did not sleep in the nights,
+So that we may sleep peacefully.
+</pre></div><p class="author">- Hadhi Harees</p></div>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Pranayamashi</h2>
+                <p>This website is a humble space created to gather the heartfelt words of praise for our beloved Prophet, Muhammad (ﷺ). This is the complete and final archive of poems from our community of writers, refined and presented as a single offering of love.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>പ്രണയമഷി | Pranayamashi</h3>
+            <p>The Complete Archive of Devotional Poetry for the Prophet (ﷺ).</p>
+            <p>© 2025 Pranayamashi | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
